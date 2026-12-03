@@ -2,6 +2,7 @@
 layout: post
 title: "薄世宁医学讲义"
 date: 2026-12-03
+cover: "🏥"
 categories: [Notes]
 tags: [读书]
 ---
