@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>薄世宁医学讲义 - 独行深山</title>
+    <meta name="author"  content="王一舠">
+    <meta name="description" content="去创造点什么而不是依靠别人活着">
+    <meta name="keywords"  content="南京 个人开发者 软件开发 公众号开发 小程序开发 App开发 商城开发 系统开发">
+    <meta name="msvalidate.01" content="B2B7279843FD6B9A9746C37327324ACF" />
+    <link rel="canonical" href="https://wangxuan.me/notes/2026/12/03/bo-shining-s-medical-lecture-notes.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="薄世宁医学讲义 - 独行深山">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wangxuan.me/notes/2026/12/03/bo-shining-s-medical-lecture-notes.html">
+    <meta property="og:description" content="去创造点什么而不是依靠别人活着">
+    <meta property="og:site_name" content="独行深山">
+    <meta name="twitter:card" content="summary">
+    <link rel="alternate" type="application/rss+xml" title="独行深山" href="/rss.xml">
+
+    <!-- 主题脚本：首屏渲染前确定暗色，避免闪烁 -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('theme');
+          var prefers = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (t === 'dark' || (!t && prefers)) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="stylesheet" href="/assets/css/main.css">
+
+    
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3202703159392077"
+         crossorigin="anonymous"></script>
+    
+
+    <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wwhkmu5o9p");
+</script>
+
+    
+    <script>window.MathJax={tex2jax:{inlineMath:[['$','$']],skipTags:['script','noscript','style','textarea','pre']}};</script>
+    <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
+    
+</head>
+
+<body class="min-h-screen flex flex-col">
+    <header class="site-header">
+  <div class="mx-auto flex h-16 max-w-5xl items-center justify-between px-5">
+    <a href="/" class="text-lg font-bold tracking-tight text-slate-900 dark:text-white">独行深山</a>
+
+    <nav class="hidden items-center gap-6 md:flex">
+      
+        <a href="/" 
+           class="text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">首页</a>
+      
+        <a href="/tags.html" 
+           class="text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">标签</a>
+      
+        <a href="/categories.html" 
+           class="text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">分类</a>
+      
+        <a href="/friends.html" 
+           class="text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">友链</a>
+      
+        <a href="/about.html" 
+           class="text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">关于</a>
+      
+        <a href="https://moyue.wangxuan.me/" target="_blank" rel="noopener"
+           class="text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">墨阅</a>
+      
+        <a href="https://quant.wangxuan.me/" target="_blank" rel="noopener"
+           class="text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">量化</a>
+      
+        <a href="https://photo.wangxuan.me/" target="_blank" rel="noopener"
+           class="text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">相册</a>
+      
+        <a href="https://works.wangxuan.me/" target="_blank" rel="noopener"
+           class="text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">作品</a>
+      
+    </nav>
+
+    <div class="flex items-center gap-1">
+      <button id="theme-toggle" type="button"
+              class="rounded-full p-2 text-slate-500 transition hover:bg-slate-100 hover:text-brand dark:text-slate-400 dark:hover:bg-slate-800"
+              aria-label="切换明暗主题">
+        <span class="hidden dark:block">
+
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  
+</span>
+        <span class="block dark:hidden">
+
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+  
+</span>
+      </button>
+      <button id="menu-toggle" type="button"
+              class="rounded-full p-2 text-slate-500 transition hover:bg-slate-100 hover:text-brand dark:text-slate-400 dark:hover:bg-slate-800 md:hidden"
+              aria-label="打开菜单" aria-expanded="false">
+        
+
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  
+
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobile-menu" class="hidden border-t border-slate-200/70 px-5 py-3 dark:border-slate-700/60 md:hidden">
+    
+      <a href="/" 
+         class="block py-2 text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">首页</a>
+    
+      <a href="/tags.html" 
+         class="block py-2 text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">标签</a>
+    
+      <a href="/categories.html" 
+         class="block py-2 text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">分类</a>
+    
+      <a href="/friends.html" 
+         class="block py-2 text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">友链</a>
+    
+      <a href="/about.html" 
+         class="block py-2 text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">关于</a>
+    
+      <a href="https://moyue.wangxuan.me/" target="_blank" rel="noopener"
+         class="block py-2 text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">墨阅</a>
+    
+      <a href="https://quant.wangxuan.me/" target="_blank" rel="noopener"
+         class="block py-2 text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">量化</a>
+    
+      <a href="https://photo.wangxuan.me/" target="_blank" rel="noopener"
+         class="block py-2 text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">相册</a>
+    
+      <a href="https://works.wangxuan.me/" target="_blank" rel="noopener"
+         class="block py-2 text-sm text-slate-600 transition hover:text-brand dark:text-slate-300 dark:hover:text-brand">作品</a>
+    
+  </nav>
+</header>
+
+
+    
+    
+
+    <article class="mx-auto w-full max-w-reader px-5 py-10 sm:py-14">
+        
+        <header class="mb-8">
+            <div class="mb-4 flex flex-wrap gap-2">
+                
+                
+                <a href="/tags.html#%E8%AF%BB%E4%B9%A6" class="ui-tag">读书</a>
+                
+                
+            </div>
+            <h1 class="text-3xl font-bold leading-tight text-slate-900 dark:text-white sm:text-4xl">薄世宁医学讲义</h1>
+            <div class="mt-4 flex items-center gap-4 text-sm text-slate-500 dark:text-slate-400">
+                <span>王一舠</span>
+                <span>·</span>
+                <time datetime="2026-12-03">03 Dec 2026</time>
+            </div>
+        </header>
+        
+
+        <div class="prose-reader">
+            <h2 id="自序">自序</h2>
+
+<blockquote>
+  <p>包括《人类简史》《未来简史》《医生的精进》《清单革命》《西方医学史》《疾病的价值》《我们为什么会生病》……；</p>
+</blockquote>
+
+<h2 id="前言">前言</h2>
+
+<blockquote>
+  <p>听诊器的秘密，或许没有一个医生告诉过你，但它正是医学的本质：戴上科学的面具，表达关怀和仁爱。</p>
+</blockquote>
+
+<h2 id="第一章-理解医学的前提">第一章 理解医学的前提</h2>
+
+<blockquote>
+  <p>酗酒的人突然断了酒，严重的有可能昏迷。</p>
+</blockquote>
+
+<blockquote>
+  <p>你可能会产生困惑，既然疾病治愈必须依赖自我修复，那医疗手段还有什么用呢？我认为，在疾病尤其是大病面前，医疗手段的支持作用是必不可少的。因为这时候，人体的自我修复系统已经很难独立应对损害因素。医疗手段的支持，就是为自我修复赢得时间、创造条件，等待自我修复系统最终发挥作用并战胜疾病。</p>
+</blockquote>
+
+<h2 id="第二章-什么是疾病">第二章 什么是疾病</h2>
+
+<blockquote>
+  <p>原癌基因是细胞内与细胞增殖相关的基因，是维持机体正常生命活动所必需的。当原癌基因的结构或调控区发生变异，基因产物增多或活性增强时，使细胞过度增殖，从而形成肿瘤。</p>
+</blockquote>
+
+<blockquote>
+  <p>战地医生在创伤性大出血伤员的抢救上最有经验，因为在炮火无情的战场上，很多伤员都会出现大出血的情况。大出血会导致低血压，这时按理应该输血，可战场上哪有那么多血给伤员输呢？所以，以前医生在做手术之前就只能给病人输入大量的液体，先把血压提升起来，以保住伤员的命。<br />
+但是到了2006年，一位美国军医认为快速、过多地输液提升血压的做法会加速伤员死亡。因为大量输液会稀释血液中促进凝血的物质，而且人在大出血时，低血压的症状是一种自我保护，它会减慢出血速度。如果采用大量输液的方式来提高血压，出血速度反而会加快，也会加速伤员的死亡。所以这位军医认为，关于创伤性大出血伤员的抢救，止血才是关键，应该减少输液量，在手术止血之前应该让伤员的血压维持在较低的水平。按照这个做法，伤员的死亡率从以前的65%降到了17%，相当于在每100个伤员里，多救活了48个。当时这个救治方案被评为“美国陆军年度十大发明”之一，甚至有人觉得它可以与人类第一次使用抗生素相媲美。这种策略也得到了推广，现在全世界的医生都在这么做。</p>
+</blockquote>
+
+<blockquote>
+  <p>比如脑梗死这种病，通常会出现三个症状——“120”。“1”是指一张脸左右不对称，口角歪斜；“2”的意思是将两只胳膊平举时，胳膊无力、下垂；“0”则指别人在聆听病人说话时，发现病人口齿不清。如果一个人同时出现这三个症状，那么他有90%以上的可能患有脑梗死。</p>
+</blockquote>
+
+<blockquote>
+  <p>人类生存的必不可少的一项机制就是代偿。因为危险带来的损伤无时不在，所以急性损伤靠修复，慢性和持续性的损伤就只能依靠代偿。</p>
+</blockquote>
+
+<blockquote>
+  <p>具体来说，就是上亿年前的某一天，细胞吞噬了细菌。吞噬后，不仅二者都生存了下来，而且它们两个还发现这样“搭伙过日子”最经济、最有效率。再经过亿万年的进化，细菌就慢慢地演变成了细胞里的关键物质——线粒体。</p>
+</blockquote>
+
+<blockquote>
+  <p>现在的研究认为，经过女性产道生产的婴儿可以迅速建立起第一道多样性更好的肠道菌群。</p>
+</blockquote>
+
+<h2 id="第三章-医疗活动的实质">第三章 医疗活动的实质</h2>
+
+<blockquote>
+  <p>比如口腔卫生和刷牙。刷牙这件事并不简单，不刷牙不仅会带来口臭、龋齿、牙周炎、牙齿松动、脱落等问题，而且最新研究显示，口腔健康还与心血管疾病、糖尿病、肝病等多种疾病有关，尤其是心血管疾病。每天多刷一次牙，心血管疾病的风险可以降低9%。定期看牙医并且进行专业牙齿清洁的人，心血管疾病的风险降低14%。保持口腔清洁，可能还有利于预防阿尔茨海默病。</p>
+</blockquote>
+
+<h2 id="第四章-需要重新认识的疾病">第四章 需要重新认识的“疾病”</h2>
+
+<blockquote>
+  <p>1958年，心理学家约瑟夫·布雷迪设计并完成了一个关于压力和消化性溃疡关系的实验。两只猴子分别被捆在两把椅子上，每20秒钟椅子会自动放电一次。其中一只猴子的面前有一个开关，如果它能在快要放电的时候准确地按下开关，那么两只猴子就可以同时避免遭受电击。如果按错了，它们就要一起忍受电流的折磨。其中一只猴子掌握着两只猴子的命运，另一只猴子只能被动等待。<br />
+几天后，负责按压开关的那只猴子得了胃溃疡，另一只安然无恙。既然两只猴子承受电击的电量和频率是一样的，为什么一只生病，另一只没事呢？这是因为负责按压开关的那只猴子始终处于一种高度紧张的心理状态，而另一个猴子只能听天由命，自然没有心理负担。剧烈的心理变化，是这个实验中让那只负责按压开关的猴子得病不可缺少的环节。对于猴子来说，遭受电击是一种刺激，我们称之为应激。仅有应激，不会得病，而对应激产生剧烈的心理变化，之后引起身体上的病，这就是心身疾病，也就是心理剧烈变化带来的躯体疾病。</p>
+</blockquote>
+
+<p>这个实验重复过多少次？每次都是这个结果吗？</p>
+<blockquote>
+  <p>加拿大研究人员发现，伞兵训练季结束后，患胃溃疡的伞兵的数量比平时多出4倍。这一研究说明了紧张、压力和焦虑对胃溃疡的发生有影响。</p>
+</blockquote>
+
+<blockquote>
+  <p>游泳对身体有很大好处，但降低精神负担和解决精神问题的功用相对较弱，骑单车则相反。</p>
+</blockquote>
+
+<p>意思是骑单车对身体没好处？</p>
+
+<blockquote>
+  <p>1926年3月16日，梁启超接受了肾切除手术。主刀医生是当时协和医院外科“一把刀”——院长刘瑞恒博士。手术非常顺利，但是，医生给切下来的肾做病理检查时却发现，这个肿块是良性的，它不是癌，而且手术后梁启超尿血的症状并没有消失。直到今天，网络上仍然存在关于这个病例的争论。有人说，北京协和医院割错了肾，把好肾切了，留下了坏肾，这是医疗事故，是医生玩忽职守，草菅人命。那么真相到底是什么呢？<br />
+李昕得出的结论是：北京协和医院并没有切错肾。当时的X光检查显示梁的右肾有问题，手术切除的也是右肾，并不存在切错一说。只是肾上肿瘤是良性的，它也不是梁启超尿血的原因。不过，这个手术在客观上仍然给梁启超造成了损害。</p>
+</blockquote>
+
+<h2 id="第五章-医学演化的里程碑">第五章 医学演化的里程碑</h2>
+
+<blockquote>
+  <p>在200多年前，麻醉药还没有出现，人们要是得了必须做手术才能治愈的病，只能选择忍着疼做手术或不做手术等死。所以，那个时代的外科手术更像是“用疼痛来换命”。当时，医生要么让病人喝醉了再上手术台，要么用棍子打晕病人，然后把病人捆在手术台上，再找三五个大汉把病人按住。随后医生会抓紧时间手术，力求速战速决。病人为了活命就得忍受疼痛，医生为了救命就得快。据说，当时一位俄国医生可以在3分钟内锯断大腿，半分钟内切掉一只乳房；一位法国医生可以在24小时内为200个病人完成截肢手术。<br />
+英国医生罗伯特·李斯顿（RobertListon）可谓当时做手术最快的人，他能在28秒内截掉一条腿，人称“李斯顿飞刀”。1842年，他在做一台截肢手术时，手起刀落间砍下了病人的一条大腿，但是现场同时响起了三个人的惨叫。因为砍的速度太快了，他不仅切掉了病人的腿，还把助手的两根手指头和一位围观医生的要害部位切了。后来，被截肢的病人、被砍掉手指的助手，还有那个倒霉的观众相继死亡。一刀三命，这台死亡率300%的手术也成了医学史上死亡率最高的一台手术。</p>
+</blockquote>
+
+<h2 id="第七章-医生的精进与病人的修炼">第七章 医生的精进与病人的修炼</h2>
+
+<blockquote>
+  <p>20世纪90年代，纽约地铁曾经是犯罪高发场所。盗窃、抢劫、谋杀、性骚扰案件时有发生。1994年，威廉·布拉顿（WilliamBratton）被任命为纽约市警察局长。他没有增加警力，也没有安装无数的探头，更没有在车厢里布置便衣警察，他主要做了一件事——在地铁出口抓逃票的人。不到两年，他就在没有增加预算和人力的情况下，把纽约市变成了全美最安全的大城市。为什么抓住逃票的人就可以打击犯罪呢？因为布拉顿发现，每7名逃票者当中就有一个在逃犯，每20名逃票者当中就有一个人携带了武器。遵守法律的人是不会逃票的，逃票这一行为或多或少暗藏着不安全因素。布拉顿就这样找到了打击地铁犯罪的杠杆解，他自己也在1996年被选为《时代周刊》杂志的封面人物。</p>
+</blockquote>
+
+<p>时代周刊封面人物，就这？</p>
+
+<blockquote>
+  <p>睡眠过少和过多，都会影响健康。德国图宾根大学有一项研究指出，熬夜会破坏肾上腺素等物质分泌的昼夜节律，从而抑制免疫细胞中的T细胞对侵入人体的病原体或者肿瘤细胞黏附能力的发挥。T细胞杀伤“敌人”的能力下降，会影响免疫细胞的功能。睡得时间过长同样有害。《欧洲心脏杂志》上发表的一项涉及多国的11万受试者的大规模队列研究结果显示：每天睡眠时间超过9小时，普通人的死亡风险和严重心血管疾病发病风险显著增加。</p>
+</blockquote>
+
+        </div>
+
+        
+        <div class="mt-10 flex items-center gap-3 border-t border-slate-200 pt-6 dark:border-slate-700">
+            <span class="text-sm text-slate-500 dark:text-slate-400">分享：</span>
+            <div id="share-bar" data-url="https://wangxuan.me/notes/2026/12/03/bo-shining-s-medical-lecture-notes.html" data-title="薄世宁医学讲义"></div>
+        </div>
+        
+
+        <section class="mt-12 ui-card">
+            <div class="flex items-center gap-4">
+                <img src="/assets/img/profile.png" alt="王一舠" class="h-14 w-14 rounded-full object-cover shadow-soft">
+                <div>
+                    <div class="font-semibold text-slate-900 dark:text-white">王一舠</div>
+                    <p class="text-sm text-slate-500 dark:text-slate-400">交流，讨论，分享； 思考，总结，沉淀</p>
+                </div>
+            </div>
+            
+            <ul class="mt-4 flex flex-wrap gap-3">
+                
+                
+                <li>
+                    <a href="//weibo.com/halfg0d" target="_blank" rel="noopener" class="text-slate-400 transition hover:text-brand" aria-label="weibo">
+                        
+
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M10.098 20.323c-3.977.391-7.414-1.406-7.672-4.02-.259-2.609 2.759-5.047 6.74-5.441 3.979-.394 7.413 1.404 7.671 4.018.259 2.6-2.759 5.049-6.737 5.439l-.002.004zM9.05 17.219c-.384.616-1.208.884-1.829.602-.612-.279-.793-.991-.406-1.593.379-.595 1.176-.861 1.793-.601.622.263.82.972.442 1.592zm1.27-1.627c-.141.237-.449.353-.689.253-.236-.09-.313-.361-.177-.586.138-.227.436-.346.672-.24.239.09.315.36.18.601l.014-.028zm.176-2.719c-1.893-.493-4.033.45-4.857 2.118-.836 1.704-.026 3.591 1.886 4.21 1.983.64 4.318-.341 5.132-2.179.8-1.793-.201-3.642-2.161-4.149zm7.563-1.224c-.346-.105-.57-.18-.405-.615.375-.977.42-1.804 0-2.404-.781-1.112-2.915-1.053-5.364-.03 0 0-.766.331-.571-.271.376-1.217.315-2.224-.27-2.809-1.338-1.337-4.869.045-7.888 3.08C1.309 10.87 0 13.273 0 15.348c0 3.981 5.099 6.395 10.086 6.395 6.536 0 10.888-3.801 10.888-6.82 0-1.822-1.547-2.854-2.915-3.284v.01zm1.908-5.092c-.766-.856-1.908-1.187-2.96-.962-.436.09-.706.511-.616.932.09.42.511.691.932.602.511-.105 1.067.044 1.442.465.376.421.466.977.316 1.473-.136.406.089.856.51.992.405.119.857-.105.992-.512.33-1.021.12-2.178-.646-3.035l.03.045zm2.418-2.195c-1.576-1.757-3.905-2.419-6.054-1.968-.496.104-.812.587-.706 1.081.104.496.586.813 1.082.707 1.532-.331 3.185.15 4.296 1.383 1.112 1.246 1.429 2.943.947 4.416-.165.48.106 1.007.586 1.157.479.165.991-.104 1.157-.586.675-2.088.241-4.478-1.338-6.235l.03.045z"/></svg>
+  
+
+                    </a>
+                </li>
+                
+                
+                <li>
+                    <a href="//douban.com/people/stardust1900" target="_blank" rel="noopener" class="text-slate-400 transition hover:text-brand" aria-label="douban">
+                        
+
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" style="transform: scale(0.82); transform-origin: center;"><path d="M.51 3.06h22.98V.755H.51V3.06Zm20.976 2.537v9.608h-2.137l-1.669 5.76H24v2.28H0v-2.28h6.32l-1.67-5.76H2.515V5.597h18.972Zm-5.066 9.608H7.58l1.67 5.76h5.501l1.67-5.76ZM18.367 7.9H5.634v5.025h12.733V7.9Z"/></svg>
+  
+
+                    </a>
+                </li>
+                
+                
+                <li>
+                    <a href="//twitter.com/halfg0d" target="_blank" rel="noopener" class="text-slate-400 transition hover:text-brand" aria-label="twitter">
+                        
+
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" style="transform: scale(0.84); transform-origin: center;"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg>
+  
+
+                    </a>
+                </li>
+                
+                
+                <li>
+                    <a href="//github.com/stardust1900" target="_blank" rel="noopener" class="text-slate-400 transition hover:text-brand" aria-label="github">
+                        
+
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+  
+
+                    </a>
+                </li>
+                
+            </ul>
+            
+        </section>
+
+        
+        <section class="mt-8 overflow-hidden rounded-xl">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-3202703159392077"
+                 data-ad-slot="9669290191"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </section>
+        
+
+        
+        <nav class="mt-10 grid gap-4 grid-cols-1" aria-label="文章导航">
+            
+            
+            
+            
+            
+            <a href="/notes/2026/11/18/Clear-Thinking.html" rel="prev" aria-label="上一篇：清晰思考"
+               class="ui-card group flex items-center gap-4 p-4">
+                <div class="h-16 w-16 flex-none overflow-hidden rounded-xl bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-700 dark:to-slate-800">
+                    
+                    <span class="flex h-full w-full items-center justify-center text-2xl transition duration-500 group-hover:scale-110">🎯</span>
+                    
+                </div>
+                <div class="min-w-0">
+                    <span class="text-xs font-medium text-slate-400 dark:text-slate-500">上一篇</span>
+                    <div class="mt-0.5 line-clamp-2 text-[15px] font-semibold leading-snug text-slate-900 transition group-hover:text-brand dark:text-white">清晰思考</div>
+                    <time class="mt-1 block text-xs text-slate-400 dark:text-slate-500" datetime="2026-11-18">2026-11-18</time>
+                </div>
+            </a>
+            
+
+            
+        </nav>
+        
+
+        <section class="mt-10">
+            <div id="comments">
+                <script src="https://utteranc.es/client.js"
+                        repo="stardust1900/stardust1900.github.io"
+                        issue-term="title"
+                        label="comment"
+                        theme="github-light"
+                        crossorigin="anonymous"
+                        async>
+                </script>
+            </div>
+        </section>
+    </article>
+
+    <footer class="mt-16 border-t border-slate-200 bg-white/60 py-8 dark:border-slate-700/60 dark:bg-slate-900/40">
+  <div class="mx-auto flex max-w-5xl flex-col items-center gap-3 px-5 text-center text-sm text-slate-500 dark:text-slate-400">
+    <a href="/rss.xml" target="_blank" class="inline-flex items-center gap-1.5 text-slate-500 transition hover:text-brand dark:text-slate-400">
+      
+
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9h2.5A11.5 11.5 0 0 0 4 8.5V11Zm0 4a5 5 0 0 1 5 5h2.5A7.5 7.5 0 0 0 4 12.5V15Zm2 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/></svg>
+  
+<span>RSS</span>
+    </a>
+    <div>独行深山 © 2026</div>
+    <div>Powered by <a href="//jekyllrb.com" class="hover:text-brand">Jekyll</a> · Built with <a href="https://tailwindcss.com" class="hover:text-brand">Tailwind CSS</a></div>
+  </div>
+</footer>
+
+
+    <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
